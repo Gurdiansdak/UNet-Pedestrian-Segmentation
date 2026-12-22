@@ -1,0 +1,15 @@
+{
+    "model_name": "U-Net Pedestrian Segmentation",
+    "dataset": "Penn-Fudan Pedestrian Dataset",
+    "image_size": [
+        128,
+        128
+    ],
+    "channels": 3,
+    "threshold": 0.5,
+    "normalization": "0-1",
+    "classes": [
+        "background",
+        "pedestrian"
+    ]
+}
